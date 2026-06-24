@@ -206,7 +206,7 @@ const App = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-500 font-medium">Calificación Promedio</p>
-                  <p className="text-xl font-bold text-gray-900">3.9/6 Estrellas</p>
+                  <p className="text-xl font-bold text-gray-900">3.9/5 Estrellas</p>
                 </div>
               </div>
             </div>
